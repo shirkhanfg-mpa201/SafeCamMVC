@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\viewmodels\\branchviewmodels\\branchupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\viewmodels\\branchviewmodels\\branchupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\viewmodels\\branchviewmodels\\branchcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\viewmodels\\branchviewmodels\\branchcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\viewmodels\\branchviewmodels\\branchgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\viewmodels\\branchviewmodels\\branchgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|c:\\users\\user\\source\\repos\\safecammvc\\safecammvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{173F6532-A24F-4AC0-8A0E-806822B3DBA0}|SafeCamMVC\\SafeCamMVC.csproj|solutionrelative:safecammvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Contexts\\AppDbContext.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Contexts\\AppDbContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:47:49.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T08:42:34.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Controllers\\BranchController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Controllers\\BranchController.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Controllers\\BranchController.cs*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAwwGAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:42:03.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BranchUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchUpdateVM.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchUpdateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchUpdateVM.cs*",
+              "RelativeToolTip": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchUpdateVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:41:28.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BranchCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchCreateVM.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchCreateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchCreateVM.cs*",
+              "RelativeToolTip": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchCreateVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:41:12.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BranchGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchGetVM.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchGetVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\BranchViewModels\\BranchGetVM.cs*",
+              "RelativeToolTip": "SafeCamMVC\\ViewModels\\BranchViewModels\\BranchGetVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:41:00.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Common\\BaseEntity.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Models\\Common\\BaseEntity.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:25:10.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Models\\Branch.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Branch.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Models\\Branch.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:24:50.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Models\\Team.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\Team.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Models\\Team.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:24:33.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Account\\Register.cshtml*",
+              "RelativeToolTip": "SafeCamMVC\\Views\\Account\\Register.cshtml*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T08:18:43.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Account\\Login.cshtml*",
+              "RelativeToolTip": "SafeCamMVC\\Views\\Account\\Login.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T08:18:19.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\LoginVM.cs*",
+              "RelativeToolTip": "SafeCamMVC\\ViewModels\\LoginVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:41:36.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ViewModels\\RegisterVM.cs*",
+              "RelativeToolTip": "SafeCamMVC\\ViewModels\\RegisterVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:41:22.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Models\\AppUser.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Models\\AppUser.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:39:33.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:37:58.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Program.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Program.cs*",
+              "RelativeToolTip": "SafeCamMVC\\Program.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:13:30.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:33:24.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:33:12.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAiwF0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:33:04.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAPkCAAAAAAAAAAAiwBMDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:32:40.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SafeCamMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:32:32.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "SafeCamMVC\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "SafeCamMVC\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-15T07:28:53.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:15:42.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SafeCamMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SafeCamMVC\\SafeCamMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SafeCamMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv0IAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T07:13:49.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
